@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Lớp Học</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fff0f5; /* Light pink background */
+            color: #334155;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 1rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <header class="bg-rose-500 text-white p-6 shadow-md">
+        <div class="container flex justify-between items-center flex-wrap">
+            <h1 class="text-xl sm:text-2xl font-bold">Trang Web Lớp 9A2 Số 1 Bản Lang ♥️</h1>
+            <nav class="mt-4 sm:mt-0">
+                <a href="#about-us" class="mx-2 hover:underline">Giới thiệu</a>
+                <a href="#announcements" class="mx-2 hover:underline">Thông báo</a>
+                <a href="#timetable" class="mx-2 hover:underline">Thời khóa biểu</a>
+                <a href="#members" class="mx-2 hover:underline">Thành viên</a>
+                <a href="#resources" class="mx-2 hover:underline">Tài liệu</a>
+                <a href="#events" class="mx-2 hover:underline">Hoạt động</a>
+                <a href="#contact" class="mx-2 hover:underline">Liên hệ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container py-8">
+        
+        <!-- Mục Giới thiệu chung -->
+        <section id="about-us" class="card">
+            <h2 class="text-2xl font-semibold mb-4 border-b-2 border-rose-500 pb-2">Giới thiệu về lớp</h2>
+            <div class="prose max-w-none">
+                <p>Chào mừng các bạn đến với trang web của lớp chúng ta! Đây là nơi để cập nhật các thông tin quan trọng, chia sẻ tài liệu học tập, và lưu giữ những khoảnh khắc đáng nhớ của cả lớp.</p>
+                <ul class="list-disc list-inside mt-4">
+                    <li><strong>Tên lớp:</strong> [Tên Lớp]</li>
+                    <li><strong>Năm học:</strong> [Năm Học]</li>
+                    <li><strong>Giáo viên chủ nhiệm:</strong> [Giáo viên chủ nhiệm]</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Mục Thông báo & Tin tức -->
+        <section id="announcements" class="card">
+            <h2 class="text-2xl font-semibold mb-4 border-b-2 border-rose-500 pb-2">Thông báo & Tin tức</h2>
+            <div id="announcement-list" class="space-y-4">
+                <!-- Thông báo sẽ được thêm vào đây bằng JavaScript -->
+            </div>
+            <div class="mt-6">
+                <input type="text" id="new-announcement-input" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-rose-500" placeholder="Nhập thông báo mới...">
+                <button onclick="addAnnouncement()" class="mt-4 w-full bg-rose-500 text-white py-3 rounded-lg font-bold hover:bg-rose-600 transition-colors">Đăng thông báo</button>
+            </div>
+        </section>
+        
+        <!-- Mục Thời khóa biểu -->
+        <section id="timetable" class="card">
+            <h2 class="text-2xl font-semibold mb-4 border-b-2 border-rose-500 pb-2">Thời khóa biểu</h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full">
+                    <thead>
+                        <tr>
+                            <th class="bg-rose-200 font-semibold">Tiết</th>
+                            <th class="bg-rose-200 font-semibold">Thứ Hai</th>
+                            <th class="bg-rose-200 font-semibold">Thứ Ba</th>
+                            <th class="bg-rose-200 font-semibold">Thứ Tư</th>
+                            <th class="bg-rose-200 font-semibold">Thứ Năm</th>
+                            <th class="bg-rose-200 font-semibold">Thứ Sáu</th>
+                            <th class="bg-rose-200 font-semibold">Thứ Bảy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="bg-rose-50">1</td>
+                            <td class="bg-rose-50">Toán</td>
+                            <td class="bg-rose-50">Văn</td>
+                            <td class="bg-rose-50">Anh</td>
+                            <td class="bg-rose-50">Sinh</td>
+                            <td class="bg-rose-50">Hóa</td>
+                            <td class="bg-rose-50">Tin học</td>
+                        </tr>
+                        <tr>
+                            <td class="bg-rose-50">2</td>
+                            <td class="bg-rose-50">Lý</td>
+                            <td class="bg-rose-50">Toán</td>
+                            <td class="bg-rose-50">Sử</td>
+                            <td class="bg-rose-50">Địa</td>
+                            <td class="bg-rose-50">GDCD</td>
+                            <td class="bg-rose-50">Lý</td>
+                        </tr>
+                        <tr>
+                            <td class="bg-rose-50">3</td>
+                            <td class="bg-rose-50">Hóa</td>
+                            <td class="bg-rose-50">Sinh</td>
+                            <td class="bg-rose-50">Văn</td>
+                            <td class="bg-rose-50">Toán</td>
+                            <td class="bg-rose-50">Thể dục</td>
+                            <td class="bg-rose-50">Hóa</td>
+                        </tr>
+                        <!-- Thêm các tiết khác tại đây -->
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-6 text-center">
+                <a href="#" class="bg-gray-200 text-gray-700 py-2 px-4 rounded-lg font-bold hover:bg-gray-300 transition-colors">Tải xuống thời khóa biểu (PDF/Excel)</a>
+                <p class="text-sm text-gray-500 mt-2">Hãy thay đổi liên kết này để trỏ đến file thời khóa biểu thực tế của lớp bạn.</p>
+            </div>
+        </section>
+
+        <!-- Mục Danh sách thành viên -->
+        <section id="members" class="card">
+            <h2 class="text-2xl font-semibold mb-4 border-b-2 border-rose-500 pb-2">Thành viên lớp</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <!-- Thẻ học sinh ví dụ -->
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-sm border border-gray-200">
+                    <img src="https://placehold.co/120x120/fecdd3/9f1239?text=Học+sinh" alt="Ảnh học sinh" class="w-24 h-24 rounded-full mx-auto mb-2">
+                    <h3 class="text-lg font-medium">Nguyễn Văn A</h3>
+                    <p class="text-sm text-gray-500">Lớp trưởng</p>
+                </div>
+                <!-- Thẻ giáo viên ví dụ -->
+                <div class="text-center p-4 bg-gray-50 rounded-lg shadow-sm border border-gray-200">
+                    <img src="https://placehold.co/120x120/fecdd3/9f1239?text=Giáo+viên" alt="Ảnh giáo viên" class="w-24 h-24 rounded-full mx-auto mb-2">
+                    <h3 class="text-lg font-medium">Cô Trần Thị B</h3>
+                    <p class="text-sm text-gray-500">Giáo viên Toán</p>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 mt-6">Bạn có thể chỉnh sửa file HTML này để thêm danh sách thành viên của lớp.</p>
+        </section>
+
+        <!-- Mục Tài liệu học tập -->
+        <section id="resources" class="card">
+            <h2 class="text-2xl font-semibold mb-4 border-b-2 border-rose-500 pb-2">Tài liệu học tập</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Thẻ tài liệu ví dụ -->
+                <div class="bg-gray-50 p-4 rounded-lg shadow-sm border border-gray-200">
+                    <h3 class="text-lg font-medium mb-2">Tóm tắt kiến thức chương 1</h3>
+                    <p class="text-gray-600 text-sm">Tài liệu PDF môn Toán.</p>
+                    <a href="#" class="mt-3 inline-block text-rose-600 hover:text-rose-800 transition-colors">Tải xuống</a>
+                </div>
+                <!-- Thẻ bài tập ví dụ -->
+                <div class="bg-gray-50 p-4 rounded-lg shadow-sm border border-gray-200">
+                    <h3 class="text-lg font-medium mb-2">Đề thi giữa kỳ môn Vật Lý</h3>
+                    <p class="text-gray-600 text-sm">Đề thi và đáp án năm học trước.</p>
+                    <a href="#" class="mt-3 inline-block text-rose-600 hover:text-rose-800 transition-colors">Tải xuống</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mục Hoạt động ngoại khóa & Sự kiện -->
+        <section id="events" class="card">
+            <h2 class="text-2xl font-semibold mb-4 border-b-2 border-rose-500 pb-2">Hoạt động ngoại khóa & Sự kiện</h2>
+            <div class="prose max-w-none">
+                <ul class="list-disc list-inside mt-4">
+                    <li><strong>Ngày 05/11/2025:</strong> Hoạt động cắm trại dã ngoại toàn trường.</li>
+                    <li><strong>Ngày 10/12/2025:</strong> Cuộc thi hùng biện tiếng Anh cấp trường.</li>
+                    <li><strong>Ngày 20/12/2025:</strong> Tiệc Giáng sinh tại phòng học.</li>
+                </ul>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+                 <!-- Thẻ hình ảnh hoạt động ví dụ -->
+                <div class="bg-gray-50 p-4 rounded-lg shadow-sm border border-gray-200">
+                    <h3 class="text-lg font-medium mb-2">Ảnh hoạt động nhóm</h3>
+                    <img src="https://placehold.co/300x200/fecdd3/9f1239?text=Ảnh+minh+họa" alt="Ảnh hoạt động nhóm" class="w-full h-auto rounded-md mt-2">
+                    <p class="text-gray-600 text-sm mt-2">Buổi thảo luận nhóm về dự án...</p>
+                </div>
+                 <!-- Thẻ hình ảnh hoạt động ví dụ -->
+                <div class="bg-gray-50 p-4 rounded-lg shadow-sm border border-gray-200">
+                    <h3 class="text-lg font-medium mb-2">Ảnh buổi ngoại khóa</h3>
+                    <img src="https://placehold.co/300x200/fecdd3/9f1239?text=Ảnh+minh+họa" alt="Ảnh hoạt động ngoại khóa" class="w-full h-auto rounded-md mt-2">
+                    <p class="text-gray-600 text-sm mt-2">Cả lớp chụp ảnh kỷ niệm tại buổi ngoại khóa.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mục Liên hệ -->
+        <section id="contact" class="card">
+            <h2 class="text-2xl font-semibold mb-4 border-b-2 border-rose-500 pb-2">Liên hệ</h2>
+            <div class="prose max-w-none">
+                <p>Mọi thắc mắc hoặc thông tin cần trao đổi, vui lòng liên hệ:</p>
+                <ul class="list-disc list-inside mt-4">
+                    <li><strong>Email GVCN:</strong> <a href="mailto:gvcn@email.com" class="text-rose-600 hover:underline">gvcn@email.com</a></li>
+                    <li><strong>Số điện thoại:</strong> 09xxxxxxxx</li>
+                    <li><strong>Link nhóm lớp:</strong> <a href="#" class="text-rose-600 hover:underline">Nhóm Messenger/Zalo/Discord</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Lưu ý về các mục phức tạp -->
+        <section class="card bg-yellow-100 border-yellow-300">
+            <h2 class="text-2xl font-semibold mb-4 text-yellow-800">Lưu ý</h2>
+            <p class="text-yellow-700">Để trang web hoạt động đầy đủ tính năng như diễn đàn, bảng điểm riêng tư, hoặc hệ thống đăng nhập, bạn sẽ cần một hệ thống cơ sở dữ liệu và lập trình phức tạp hơn. Trang web hiện tại rất phù hợp cho việc chia sẻ thông tin và cập nhật nội dung thủ công.</p>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white p-6 text-center">
+        <p>&copy; 2025 Trang web lớp học. Được tạo bởi [Tên Bạn] ♥️.</p>
+    </footer>
+
+    <script>
+        const announcements = [
+            { text: "Thông báo họp nhóm cho dự án môn Toán vào 8h tối mai.", date: "20/10/2025" },
+            { text: "Lịch kiểm tra 15 phút môn Vật Lý vào tiết 2 thứ Tư tuần này.", date: "18/10/2025" }
+        ];
+
+        function renderAnnouncements() {
+            const list = document.getElementById('announcement-list');
+            list.innerHTML = '';
+            announcements.forEach(ann => {
+                const div = document.createElement('div');
+                div.className = 'bg-rose-100 p-4 rounded-lg shadow-sm border border-rose-200';
+                div.innerHTML = `
+                    <p class="text-sm text-gray-800">${ann.text}</p>
+                    <p class="text-xs text-gray-500 mt-1">Đăng ngày: ${ann.date}</p>
+                `;
+                list.appendChild(div);
+            });
+        }
+
+        function addAnnouncement() {
+            const input = document.getElementById('new-announcement-input');
+            const text = input.value.trim();
+            if (text) {
+                const today = new Date();
+                const dateString = `${today.getDate()}/${today.getMonth() + 1}/${today.getFullYear()}`;
+                const newAnn = { text: text, date: dateString };
+                announcements.unshift(newAnn); // Thêm vào đầu mảng
+                renderAnnouncements();
+                input.value = '';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', renderAnnouncements);
+    </script>
+</body>
+</html>
